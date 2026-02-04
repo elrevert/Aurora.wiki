@@ -76,7 +76,7 @@ The following columns are sortable alphabetically by clicking on the column head
 
 The Install Date column lists the date that the .component file was first seen in the /Library/Audio/Plug-Ins/Components folder by macOS. This means it's likely that updating a plugin will cause the Install Date column to show the date of the most recent update, rather than the first time any version of that plugin was installed (as the .component file is almost always overwritten).
 
-One limitation regarding columns - custom names and short names cannot be inline edited (like they can in Logic Plug-in Manager). This is by design; because custom names need to be shown/hidden in a single column, it wouldn't be UX-friendly. They are instead fully editable in the Detail View. 
+One limitation regarding columns - custom names and short names cannot be inline edited (like they can in Logic Plug-in Manager). This is by design; custom names need to be shown/hidden in a single column, so it wouldn't be UX-friendly. They are instead fully editable in the Detail View. 
 
 ### Badges
 
