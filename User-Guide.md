@@ -25,7 +25,7 @@ If linking is successful, Aurora will then immediately scan and import all of th
 
 _________________________
 
-## Plugin Table (inc. Search and Buttons)
+## Plugin Table
 
 <img width="979" height="242" alt="Docs1" src="https://github.com/user-attachments/assets/ab8e4c92-1f6b-45d3-95b3-51988a2c7b20" />
 
