@@ -5,7 +5,7 @@ On startup, Aurora scans your Applications folder to see which version of Logic 
 
  - If Aurora detects that multiple versions of Logic are installed, it will ask you to select the version that should be integrated with Aurora. 
  - If Aurora detects that no version of Logic is installed, it will display a warning. 
- - If you only have one version of Logic installed, recognize which version it is automatically.
+ - If you only have one version of Logic installed, Aurora will recognize which version it is automatically.
  
 Aurora then attempts to link with the following files and/or folders on your system:
  
