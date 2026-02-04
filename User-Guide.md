@@ -194,7 +194,7 @@ There are various options available in the Menu Bar to improve workflow.
 
 ## I/O Label Manager
 
-<img width="1236" height="868" alt="Docs4" src="https://github.com/user-attachments/assets/f4e218c9-1c61-49ec-b2ee-a4f76cdf8924" />
+<img src="https://github.com/user-attachments/assets/f4e218c9-1c61-49ec-b2ee-a4f76cdf8924" />
 
 This is an extended version of Logic's 'I/O Labels' window. Aurora has various functions designed to make this feature more useful. 
 
