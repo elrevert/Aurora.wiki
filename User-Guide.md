@@ -17,7 +17,7 @@ Aurora then attempts to link with the following files and/or folders on your sys
 
 - ~/Music/Audio Music Apps/Databases/Tags (this folder is where custom name/category data is stored for Audio Units)
 
-These are the only four locations on your system that Aurora ever talks to (aside from normal app data storage within ~/Library/Application Support/Aurora). **Be aware that Aurora will write changes to the above files and folders directly.**
+These are the only four locations on your system that Aurora ever talks to (aside from normal app data storage within ~/Library/Application Support/Aurora). **Be aware that Aurora will write changes to the above files and folders directly as part of normal operations.**
 
 If linking is successful, Aurora will then immediately scan and import all of the relevant data required for the software to run.
 <br>
