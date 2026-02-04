@@ -118,7 +118,6 @@ Note that 'New Version Available' and 'Update Now' ONLY display if:
 1. KVR Studio Manager is linked to Aurora.
 2. A newer version of the selected plugin is available to download.
 
-
 ### Set or Remove Custom Names
 
 You can set both Custom Names [19] and Short Names [20] for plugins using these two fields. When either 'Save' [21] or 'Remove' [22] are clicked, changes are written directly to Logic (no sync required).
@@ -177,6 +176,8 @@ This section [32] allows you to filter by tags that have been assigned to plugin
 ### I/O Label Manager
 
 This [33] opens Aurora's built-in I/O Label Manager (see I/O Label Manager section).
+<br>
+<br>
  
 ## Menu Bar
 
@@ -190,6 +191,8 @@ There are various options available in the Menu Bar to improve workflow.
 - Export -> Export Tag Groups to Logic: The same functionality as the 'Export to Logic' tag filter context menu function, but in batch. Selecting this will open a dialogue box asking you to select multiple tag groups to export to Logic as Logic Categories. 
 - Export -> Export Current List to CSV: Exactly the same functionality as the action button of the same name. 
 - Window -> Open I/O Label Manager: Opens Aurora's built-in I/O Label Manager (see I/O Label Manager section).
+<br>
+<br>
 
 ## I/O Label Manager
 
@@ -234,6 +237,8 @@ Once changes are made to the I/O table (either manually or via loading a preset)
 The reason automatic pulling from Logic (or writing to Logic) is not implemented for the I/O window is essentially because making unwanted changes to I/O names can be a lot more destructive to a workflow than the other functions Aurora has that sync automatically. This is especially true when working with presets that could easily change dozens/hundreds of bus names at a time. 
 
 Aurora backs up the existing Logic I/O labels before overwriting them with new ones to mitigate for accidental overwrites/loss of data. These backups can be found in Aurora's app storage directory (~/Library/Application Support/Aurora). Restoring directly from backup will be implemented in a future version of Aurora, but for the time being you can simply replace your entire .plist file with this backed up version to restore your I/O settings. Be aware that doing this will also restore ALL of your Logic preferences to the state they were in when backed up. 
+<br>
+<br>
 
 ## Settings (Preferences)
 
