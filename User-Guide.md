@@ -87,7 +87,6 @@ Various badges can be displayed next to plugin names depending on it's status:
 - Update Available - A newer version of the plugin is available for download (according to KVR Studio Manager).
 - Can't Sync - Plugin can't by synced with KVR Studio Manager (various reasons for this; usually it means it isn't in the KVR database).
 <br>
-<br>
 
 ## Detail View (More Info Panel)
 
@@ -191,7 +190,6 @@ There are various options available in the Menu Bar to improve workflow.
 - Export -> Export Tag Groups to Logic: The same functionality as the 'Export to Logic' tag filter context menu function, but in batch. Selecting this will open a dialogue box asking you to select multiple tag groups to export to Logic as Logic Categories. 
 - Export -> Export Current List to CSV: Exactly the same functionality as the action button of the same name. 
 - Window -> Open I/O Label Manager: Opens Aurora's built-in I/O Label Manager (see I/O Label Manager section).
-<br>
 <br>
 
 ## I/O Label Manager
