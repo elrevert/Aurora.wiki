@@ -240,7 +240,7 @@ Aurora backs up the existing Logic I/O labels before overwriting them with new o
 
 ## Settings (Preferences)
 
-<img width="1012" height="664" alt="Docs5" src="https://github.com/user-attachments/assets/f03e7aae-1e76-4614-bbe6-ef6facc507bc" />
+<img src="https://github.com/user-attachments/assets/f03e7aae-1e76-4614-bbe6-ef6facc507bc" />
 
 The Settings menu contains several options that allow you to personalize/streamline your experience with Aurora. 
 
