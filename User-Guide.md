@@ -80,7 +80,7 @@ One limitation regarding columns - custom names and short names cannot be inline
 
 ### Badges
 
-Various badges can be displayed next to plugin names depending on it's status:
+Various badges may be displayed next to a plugin name, depending on the status of that plugin:
 
 - NEW - Installed or updated within the last 7 days.
 - Up-to-Date - Installed plugin version matches the latest version listed by KVR Studio Manager.
