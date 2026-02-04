@@ -1,1 +1,1 @@
-Welcome to the Aurora wiki!
+Check the sidebar for 'User Guide' ->
